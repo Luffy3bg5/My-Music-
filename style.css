@@ -1,0 +1,174 @@
+* {
+    margin : 0;
+    padding :0 ;
+    box-sizing: border-box;
+}
+
+body {
+    min-height :100vh ;
+    background :#10101a ;
+    color :white ;
+    font-family :Arial, sans-serif ;
+    display :flex ;
+    justify-content :center ;
+    align-items: center;
+    padding : 30px 15px ;
+}
+
+.player {
+    width :100% ;
+    max-width: 420px;
+    background:#1c1c2a ;
+    border-radius :20px ;
+    padding :25px ;
+    box-shadow: 0 15px 50px #0008;
+}
+
+ header {
+    display: flex; 
+    justify-content : space-between ;
+    align-items: center; 
+    margin-bottom : 30px ;
+}
+
+
+header span {
+    font-size :10px ;
+    color : #999 ;
+    letter-spacing :1px ;
+}
+
+main {
+    text-align :center ;
+}
+
+.album-art {
+  width :210px ;
+  height :210px ;
+  margin : auto ;
+  border-radius : 18px ;
+  background : linear-gradient(135deg , #7048e8 , #e052a0) ;
+  display :flex ;
+  justify-content:center;
+  align-items : center ;
+  font-size:25 px ;
+  margin-bottom :25px ;
+}
+
+#song-title {
+  font-size :21px ;
+  margin-bottom :8px ;
+}
+
+#artist-name {
+  color:#999 ;
+  font-size :14px ;
+}
+
+.progress-container{
+  display : flex ;
+  align-items : center ;
+  gap :10px ;
+  margin-top :28px ;
+  font-size:12px;
+  color:#aaa ;
+}
+
+#progress {
+  flex :1 ;
+  accent-color :#a78bfa
+ }
+
+.controls {
+  display : flex ;
+  justify-content :center ;
+  align-items :center ;
+  gap :30px ;
+  margin :25px 0 ;
+}
+
+.controls button {
+  background :none ;
+  border :none ;
+  color : white ;
+  font-size :25px ;
+  cursor :pointer ;
+}
+
+.contols .play-btn {
+  background :#a78bfa ;
+  color :#171321 ;
+  width :55px ;
+  height :55px ;
+  border-radius :50% ;
+  font-size :23px ;
+}
+
+.volume {
+  display : flex ;
+  align-items :center ;
+  justify-content :center ;
+  gap : 12px ;
+  margin-bottom :30px ;
+}
+
+#volume {
+  width:110px ;
+  accent-color :#a78bfa ;
+}
+
+.playlist-section {
+  border-top :1px solid #343446 ;
+  padding-top :20px ;
+  cursor: pointer;
+}
+
+.playlist-header {
+  display : flex ;
+  justify-content :space-between ;
+  align-items :center ;
+  margin-bottom :15px ;
+}
+
+.playlist-header h3 {
+  font-size :17px ;
+}
+
+.add-btn {
+  background :#a78bfa ;
+  color : #171321 ;
+  padding :9px 13px ;
+  border-radius : 8px ;
+  font-size : 12px ;
+  font-weight :bold ;
+  cursor : pointer ;
+}
+
+#playlist {
+  list-style :none ;
+  max-height :220px ;
+  overflow-y :auto ;
+}
+
+playlist li {
+  padding :13px 10px ;
+  border-radius :8px ;
+  display :flex ;
+  align-items :center ;
+  justify-content :space-between ;
+  cursor :pointer ;
+  color : #ddd ;
+  font-size :14px ;
+  gap :10px ;
+}
+
+#playlist li:hover ,
+#playlist li.active {
+  background : #303044;
+  color :#bba5ff ;
+}
+
+.empty {
+  color :#888 !important ;
+  cursor :default !important ;
+}
